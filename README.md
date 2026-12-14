@@ -9,7 +9,7 @@ I specialize in data analysis, business intelligence, and data visualization, tr
 
 - **SQL:** MySQL, Joins, CTEs, Window Functions
 - **Python:** Pandas, NumPy, Matplotlib, Seaborn
-- **Visualization:** Power BI, Tableau
+- **Visualization:** Power BI, PBI Services, MCP
 - **Spreadsheets:** Microsoft Excel, Pivot Tables, VLOOKUP
 - **Analytics:** Data Cleaning, EDA, KPI Reporting, Business Analysis
 
@@ -29,9 +29,9 @@ I specialize in data analysis, business intelligence, and data visualization, tr
 
 ## 🤝 Let's Connect
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- GitHub: YOUR_GITHUB_PROFILE_URL
-- Email: YOUR_EMAIL
+- LinkedIn: https://www.linkedin.com/in/mohit-patil-8ab09a218/
+- GitHub: https://github.com/mohit-735/mohit-735/edit/main/README.md
+- Email: mohitpatil.dataanalyst@gmail.com
 
 ---
 ⭐ Thanks for visiting my profile!
